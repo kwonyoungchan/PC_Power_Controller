@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NetworkConfiguration>
+  <AgentPort>9999</AgentPort>
+  <AgentCommand>AH1S_NODE_SHUTDOWN_EXECUTE</AgentCommand>
+  <SimulatorNodes>
+    <SimulatorNode>
+      <NodeName>AH1S_Sim_Node_01</NodeName>
+      <IpAddress>192.168.1.101</IpAddress>
+      <MacAddress>AA:BB:CC:DD:EE:01</MacAddress>
+    </SimulatorNode>
+    <SimulatorNode>
+      <NodeName>AH1S_Sim_Node_02</NodeName>
+      <IpAddress>192.168.1.102</IpAddress>
+      <MacAddress>AA:BB:CC:DD:EE:01</MacAddress>
+    </SimulatorNode>
+    <SimulatorNode>
+      <NodeName>AH1S_Sim_Node_03</NodeName>
+      <IpAddress>192.168.1.103</IpAddress>
+      <MacAddress>AA:BB:CC:DD:EE:01</MacAddress>
+    </SimulatorNode>
+    <SimulatorNode>
+      <NodeName>AH1S_Sim_Node_04</NodeName>
+      <IpAddress>192.168.1.104</IpAddress>
+      <MacAddress>AA:BB:CC:DD:EE:01</MacAddress>
+    </SimulatorNode>
+  </SimulatorNodes>
+</NetworkConfiguration>
